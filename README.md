@@ -1,1 +1,1 @@
-# WiRe-Positioning-System
+# WiRe Positioning System (WPS)
